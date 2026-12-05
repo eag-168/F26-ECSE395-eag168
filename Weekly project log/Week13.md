@@ -1,1 +1,2 @@
-- 
+- 11/16 I did the initial data analysis of our validation testing, creating the charts for the deterrence system validation
+- 11/19 I helped to finalize our report for submission, processing the data that we got from our refill validation testing. I ran the statistical analysis to find the mean, median, and standard deviation of refill time difference, recharging time, reinstallation time, and ease of each task
