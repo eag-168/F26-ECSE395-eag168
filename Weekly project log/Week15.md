@@ -1,0 +1,3 @@
+- 11/30 I worked independently on the final presentation
+- 12/2 We met as a group before lab to polish our presentation and rehearse, then watched the first groups present
+- 12/4 We met before class to rehearse for our presentation
